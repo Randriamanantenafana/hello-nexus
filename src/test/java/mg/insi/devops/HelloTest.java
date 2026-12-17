@@ -6,6 +6,6 @@ import static org.junit.Assert.assertEquals;
 public class HelloTest {
     @Test
     public void messageIsCorrect() {
-        assertEquals("Hello Nexus!", Hello.message());
+        assertEquals("Wrong message", Hello.message());
     }
 }
