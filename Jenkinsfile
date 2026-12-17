@@ -1,6 +1,6 @@
 pipeline {
   agent { label 'linux-maven' }
-  tools { maven 'Maven-3.9' }
+  tools { maven 'Maven-3.10.3' }
   options { disableConcurrentBuilds() }
   environment {
     NEXUS_URL = 'http://nexus:8081'
